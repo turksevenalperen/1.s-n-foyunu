@@ -157,7 +157,7 @@ const plakalar = [
 // Kura İsimleri (Sınıflara Göre)
 const sinifListesi = {
   "1. SINIF": ["UMAY", "HAKAN", "ZEHRA", "GÜLDER", "ELİF"],
-  "2. SINIF": ["SEMA", "BERAT", "HANAN", "AYNURFATMA", "FERİD", "YUNUSEMRE"]
+  "2. SINIF": ["SEMA", "BERAT", "HANAN", "AYNUR FATMA", "FERİDE", "YUNUS EMRE"]
 };
 
 // Görevler Listesi
